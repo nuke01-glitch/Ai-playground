@@ -1,6 +1,6 @@
 # 🎉 Hacktoberfest 2025: My Open-Source Journey
 
-Welcome to my Hacktoberfest 2025 kickoff repo! I'm **God**, a first-year B.Tech student at Delhi University's Cluster Innovation Centre (CIC), diving deep into the world of open-source, collaboration, and creative coding.
+Welcome to my Hacktoberfest 2025 kickoff repo! I'm **Sarthak Shree**, a first-year B.Tech student at Delhi University's Cluster Innovation Centre (CIC), diving deep into the world of open-source, collaboration, and creative coding.
 
 ---
 
